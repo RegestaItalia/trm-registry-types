@@ -27,4 +27,8 @@ export interface PackageInfo {
     dependencies: { name: string, version: string }[]
     /** Whether the release ships a namespace (see the namespace endpoint). */
     has_namespace: boolean
+    /** Whether a `LICENSE` text is available (see the license endpoint). Omitted by registries that don't support it. */
+    has_license_text?: boolean
+    /** Whether a `NOTICE` text is available (see the license endpoint). Omitted by registries that don't support it. */
+    has_notice_text?: boolean
 }
