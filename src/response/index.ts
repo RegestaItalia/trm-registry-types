@@ -14,5 +14,6 @@ export * from "./Maintainer";
 export * from "./Search";
 export * from "./PackageInfo";
 export * from "./Readme";
+export * from "./License";
 export * from "./PackageManifest";
 export * from "./Namespace";
